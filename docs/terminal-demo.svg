@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
+  <rect width="860" height="430" rx="10" fill="#0d1117"/>
+  <rect width="860" height="38" rx="10" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="430" y="24" fill="#8b949e" font-size="13" text-anchor="middle">why@demo:~ — whyrun</text>
+  <g font-size="13.5" fill="#c9d1d9">
+    <text x="20" y="68"><tspan fill="#58a6ff">$</tspan> whyrun port 18080</text>
+    <text x="20" y="94" fill="#e6edf3" font-weight="bold">Port 18080 is held by 1 process(es):</text>
+    <text x="20" y="124" fill="#7ee787">PID 4469 · python3  <tspan fill="#d29922">[container a1b2c3d4e5f6]</tspan></text>
+    <text x="40" y="150" fill="#8b949e">cmdline:   <tspan fill="#c9d1d9">python3 -m http.server 18080 --bind 127.0.0.1</tspan></text>
+    <text x="40" y="174" fill="#8b949e">exe:       <tspan fill="#c9d1d9">/usr/bin/python3.10</tspan></text>
+    <text x="40" y="198" fill="#8b949e">cwd:       <tspan fill="#c9d1d9">/home/me/demo</tspan></text>
+    <text x="40" y="222" fill="#8b949e">user:      <tspan fill="#c9d1d9">me</tspan></text>
+    <text x="40" y="246" fill="#8b949e">started:   <tspan fill="#c9d1d9">2026-08-31 10:34:49 (3s ago)</tspan></text>
+    <text x="40" y="270" fill="#8b949e">ports:     <tspan fill="#79c0ff">tcp://127.0.0.1:18080 (LISTEN)</tspan></text>
+    <text x="40" y="294" fill="#8b949e">launched by:</text>
+    <text x="150" y="294"><tspan fill="#ff7b72">1</tspan> systemd → <tspan fill="#ff7b72">412</tspan> nginx → <tspan fill="#ff7b72">3988</tspan> bash → <tspan fill="#ff7b72">4469</tspan> python3</text>
+    <text x="20" y="330"><tspan fill="#58a6ff">$</tspan> whyrun port 18080 --json | jq '.matches[0].ancestry | length'</text>
+    <text x="20" y="356" fill="#e6edf3">7</text>
+    <text x="20" y="392"><tspan fill="#58a6ff">$</tspan> <tspan fill="#c9d1d9">whyrun tree 4469 --depth 2</tspan></text>
+    <text x="20" y="416">4469 python3</text>
+  </g>
+</svg>
