@@ -1,0 +1,29 @@
+# Binaries & build output
+dist/
+whyrun
+whyrun.exe
+*.exe
+*.test
+*.out
+
+# Archives / checksums
+*.tar.gz
+*.zip
+SHA256SUMS.txt
+
+# Go workspace / coverage
+vendor/
+coverage.txt
+coverage.html
+
+# Editor / OS noise
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local environment
+.env
+.env.*
+*.local
